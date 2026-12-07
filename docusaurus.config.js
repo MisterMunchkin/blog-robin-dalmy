@@ -53,6 +53,7 @@ const config = {
     ],
   ],
   plugins: [
+    "./plugins/cloudflare-analytics.js",
     [
       "./plugins/blog-plugin.js",
       {
